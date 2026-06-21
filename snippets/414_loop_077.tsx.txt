@@ -1,0 +1,22 @@
+// Loop: 爆闪
+// Public preset ID: loop_077
+
+import React from "react";
+import { AbsoluteFill, useCurrentFrame } from "remotion";
+import { getEffect } from "../src/effects";
+import { TextAnimation } from "../src/TextAnimation";
+
+export const TextAnimationLoop077: React.FC = () => {
+  const frame = useCurrentFrame();
+
+  return (
+    <AbsoluteFill style={{ background: "#101116" }}>
+      <TextAnimation
+        effect={getEffect("loop_077")}
+        text="Your text"
+        frame={frame}
+        durationInFrames={66}
+      />
+    </AbsoluteFill>
+  );
+};

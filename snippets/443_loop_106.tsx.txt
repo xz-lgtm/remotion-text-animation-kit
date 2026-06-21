@@ -1,0 +1,22 @@
+// Loop: 随机弹跳
+// Public preset ID: loop_106
+
+import React from "react";
+import { AbsoluteFill, useCurrentFrame } from "remotion";
+import { getEffect } from "../src/effects";
+import { TextAnimation } from "../src/TextAnimation";
+
+export const TextAnimationLoop106: React.FC = () => {
+  const frame = useCurrentFrame();
+
+  return (
+    <AbsoluteFill style={{ background: "#101116" }}>
+      <TextAnimation
+        effect={getEffect("loop_106")}
+        text="Your text"
+        frame={frame}
+        durationInFrames={66}
+      />
+    </AbsoluteFill>
+  );
+};

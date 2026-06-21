@@ -1,0 +1,22 @@
+// Exit: 撕裂分割
+// Public preset ID: exit_054
+
+import React from "react";
+import { AbsoluteFill, useCurrentFrame } from "remotion";
+import { getEffect } from "../src/effects";
+import { TextAnimation } from "../src/TextAnimation";
+
+export const TextAnimationExit054: React.FC = () => {
+  const frame = useCurrentFrame();
+
+  return (
+    <AbsoluteFill style={{ background: "#101116" }}>
+      <TextAnimation
+        effect={getEffect("exit_054")}
+        text="Your text"
+        frame={frame}
+        durationInFrames={66}
+      />
+    </AbsoluteFill>
+  );
+};

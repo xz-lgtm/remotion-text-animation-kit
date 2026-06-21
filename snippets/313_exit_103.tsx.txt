@@ -1,0 +1,22 @@
+// Exit: 红色灰尘
+// Public preset ID: exit_103
+
+import React from "react";
+import { AbsoluteFill, useCurrentFrame } from "remotion";
+import { getEffect } from "../src/effects";
+import { TextAnimation } from "../src/TextAnimation";
+
+export const TextAnimationExit103: React.FC = () => {
+  const frame = useCurrentFrame();
+
+  return (
+    <AbsoluteFill style={{ background: "#101116" }}>
+      <TextAnimation
+        effect={getEffect("exit_103")}
+        text="Your text"
+        frame={frame}
+        durationInFrames={66}
+      />
+    </AbsoluteFill>
+  );
+};

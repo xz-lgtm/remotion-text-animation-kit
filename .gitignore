@@ -1,0 +1,10 @@
+node_modules/
+out/
+.DS_Store
+*.mp4
+*.mov
+*.webm
+*.gif
+*.zip
+.env
+.env.*

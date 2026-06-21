@@ -1,0 +1,23 @@
+{
+  "name": "remotion-text-animation-kit",
+  "version": "1.0.0",
+  "description": "A Remotion text animation kit with 449 reusable enter, exit, and loop presets.",
+  "type": "module",
+  "scripts": {
+    "dev": "remotion studio src/index.tsx --port=3002",
+    "compositions": "remotion compositions src/index.tsx",
+    "verify:public": "node tools/verify-public.mjs",
+    "render:single": "remotion render src/index.tsx TextAnimationSingle out/single-effect.mp4",
+    "render:catalog": "remotion render src/index.tsx TextAnimationCatalog out/full-catalog.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.481",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "remotion": "4.0.481",
+    "typescript": "5.9.3"
+  },
+  "devDependencies": {}
+}
